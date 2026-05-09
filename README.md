@@ -1,0 +1,2 @@
+# SpinCashpro
+Earning application 
